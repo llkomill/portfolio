@@ -11,11 +11,12 @@ const SITE = {
     { name: 'umlaut.dex.tj', title: 'Подготовка к telc B1/B2', type: 'Платформа', url: 'https://umlaut.dex.tj', preview: 'Ü' },
     { name: 'DEX App', host: 'dex.tj/appdex', title: 'Немецкий язык по карточкам', type: 'Мобильное приложение', url: 'https://dex.tj/appdex.html?v=2', preview: 'phone', mobileOnly: true },
     { name: 'anaesth.tj', title: 'Ассоциация анестезиологов-реаниматологов', type: 'Сайт организации', url: 'https://www.anaesth.tj', preview: 'live' },
+    { name: 'BOMO Service', title: 'Надежные мастера для ваших задач ', type: 'Платформа', url: 'https://bomoservice.vercel.app/', preview: 'live' },
   ],
   tech: [
-    { name: 'Фронтенд', items: ['HTML', 'CSS', 'JavaScript', 'React', 'Redux', 'React Router', 'Tailwind'] },
-    { name: 'Бэкенд и базы данных', items: ['PHP', 'MySQL'] },
-    { name: 'В изучении', items: ['Java'], learning: true },
+    { name: 'Фронтенд', items: ['JavaScript', 'React', 'Tailwind', 'Redux',] },
+    { name: 'Бэкенд', items: ['PHP', 'Java', 'Spring Boot'] },
+    { name: 'Базы данных', items: ['MySQL', 'PostgreSQL'] },
   ],
   services: [
     { key: 'landing', name: 'Лендинги', text: 'Одна страница для услуги, продукта или рекламы.' },
@@ -26,8 +27,6 @@ const SITE = {
   ],
   contacts: [
     { icon: 'telegram', value: '@llkomill', url: 'https://t.me/llkomill' },
-    { icon: 'whatsapp', value: '+992987916575', url: 'https://wa.me/992987916575' },
-    { icon: 'mail', value: 'olimovih.ku@gmail.com', url: 'mailto:olimovih.ku@gmail.com' },
   ],
 };
 
